@@ -22,14 +22,12 @@ pip install pynput
 ```
 
 ### 2. Unzip files
-unzip and make sure it is like
- music player(main folder)
-         
-         player.py
-         
-         presets.py
-        
-         _pycache_
+Extract `music player.zip` so your folder looks like this:
+```text
+music player/
+├── player.py
+└── presets.py
+```
          
 ### 4. Run the App
 Keep `player.py` and `presets.py` in the same folder, then run:
