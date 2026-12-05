@@ -34,6 +34,7 @@ Keep `player.py` and `presets.py` in the same folder, then run:
 python player.py
 ```
 or double click player.py
+
 *(Tip: If Roblox runs with elevated privileges on your system, run your terminal as Administrator so keystrokes register in-game.)*
 
 DO NOT CLOSE THE TERMINAL(unless you closing the app)
