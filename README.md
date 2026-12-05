@@ -33,7 +33,11 @@ Keep `player.py` and `presets.py` in the same folder, then run:
 ```bash
 python player.py
 ```
-or double click player.py
+or
+```bash
+python player.pyw
+```
+for no terrminal
 
 *(Tip: If Roblox runs with elevated privileges on your system, run your terminal as Administrator so keystrokes register in-game.)*
 
