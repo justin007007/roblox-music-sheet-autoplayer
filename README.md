@@ -21,11 +21,19 @@ A sleek, always-on-top Python desktop GUI that converts Virtual Piano text sheet
 pip install pynput
 ```
 
-### 3. Run the App
+### 2. Unzip files
+unzip and make sure it is like
+ music player(main folder)
+         player.py
+         presets.py
+         _pycache_
+         
+### 4. Run the App
 Keep `player.py` and `presets.py` in the same folder, then run:
 ```bash
 python player.py
 ```
+or double click player.py
 *(Tip: If Roblox runs with elevated privileges on your system, run your terminal as Administrator so keystrokes register in-game.)*
 
 ## 🎮 How to Use
