@@ -21,7 +21,7 @@ A sleek, always-on-top Python desktop GUI that converts Virtual Piano text sheet
 pip install pynput
 ```
 
-### 2. Unzip files
+### 3. Unzip files
 Extract `music player.zip` so your folder looks like this:
 ```text
 music player/
@@ -36,7 +36,7 @@ python player.py
 ```
 or
 ```bash
-python player.pyw
+pythonw player.py
 ```
 for no terrminal
 
