@@ -37,7 +37,7 @@ or double click player.py
 
 *(Tip: If Roblox runs with elevated privileges on your system, run your terminal as Administrator so keystrokes register in-game.)*
 
-DO NOT CLOSE THE TERMINAL(unless you closing the app)
+DO NOT CLOSE THE TERMINAL(While close app)
 
 ## 🎮 How to Use
 1. Launch **Roblox Piano Studio** and sit at an in-game piano in Roblox.
